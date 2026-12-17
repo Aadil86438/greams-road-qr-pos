@@ -1,0 +1,22 @@
+# Environment files (keep .env.example tracked, ignore local secrets)
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Go build & test artifacts
+backend/*.exe
+backend/bin/
+*.test
+*.out
+
+# Node / Vite frontend artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

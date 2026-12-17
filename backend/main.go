@@ -73,6 +73,6 @@ func main() {
 	shutCtx, shutCancel := context.WithTimeout(context.Background(), 15*time.Second)
 	defer shutCancel()
 	if err := srv.Shutdown(shutCtx); err != nil {
-		slog.Error("graceful shutdown error", "error", err)
+		slog.Error("graceful shutdown error","najeeb changed this", "error", err)
 	}
 }
